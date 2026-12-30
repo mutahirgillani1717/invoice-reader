@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+requests
+ollama
+pypdfium2
+rapidocr-onnxruntime
+onnxruntime
+opencv-python>=4.9,<5
+numpy
+pillow
+openpyxl
+reportlab
+pytest
+httpx
